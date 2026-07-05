@@ -1,0 +1,59 @@
+name: sistem_feedback_mahasiswa
+description: Sistem Feedback Mahasiswa terhadap Pembelajaran - Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP Client
+  dio: ^5.4.0
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.3
+
+  # Secure Storage (token)
+  flutter_secure_storage: ^9.0.0
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # Charts
+  fl_chart: ^0.68.0
+
+  # Utilities
+  intl: ^0.19.0
+  equatable: ^2.0.5
+
+  # UI / Fonts
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  riverpod_generator: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Inter-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
+
+  # assets:
+  #   - assets/images/
